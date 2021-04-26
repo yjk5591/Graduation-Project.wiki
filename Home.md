@@ -166,7 +166,7 @@ Member Information
 
 * Email address: yjk5591@naver.com
 
-** Lee Sora**
+**Lee Sora**
 
 * Student ID Number: 201835489
 
