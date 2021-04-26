@@ -37,6 +37,8 @@ INFORMATION FORM
 
 * Only professors with number offered in university homepage will be provided
 
+<br/>
+
 ACADEMIC HANDBOOK
 
 * Sorted by year from 2015
