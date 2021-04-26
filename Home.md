@@ -18,6 +18,7 @@ GCF(GaChon Friday)
 ### **Contents**
 
 SCHEDULE
+
 * In dates
 
 * Yearly
@@ -28,21 +29,21 @@ SCHEDULE
 
 <br/>
 
-Notification
+INFORMATION FORM
 
-* Scheduling plan for future
+* Usually formed by individual phone number
 
-* then _Plan Cat_ helps you to put into practice.
+* Sorted by name
 
-Cat raising
+* Only professors with number offered in university homepage will be provided
 
-* You will get points if you finish your plan
+ACADEMIC HANDBOOK
 
-* What can you do with points
+* Sorted by year from 2015
 
-    * buying toys and furniture
+* Categorized with each departments
 
-* When you assign things in your space, cats will come over to play randomly!
+* Page number for academic handbook in university handbook of searched department will be provided
 
 
 <br/>
@@ -147,45 +148,31 @@ Required techniques for implementation
 
 <br/>
 
-Which person has implemented for which part
+Member Information
 -------------
-**Junku Yeo**
+**Park Giseong**
 
-* _Cat Detail_ part implementation(Shop, Cat book, My things)
+* Student ID number: 2015
 
-* Item list implementation of Shop and Cat book using ImageButton
+* Department: Software
 
-* When click the item, pop-up window implementation with information about each item using CardView(Purchase window of Shop, Cat information window of Cat book)
+* Email address: 96sean@naver.com
 
-* Final Presentation
+**Yeo Junku**
 
-**Yeji Lee**
+* Student ID Number: 201635824
 
-* _Cat Main_ part implementation
+* Department: Software
 
-* Retention point at the top left of the screen using Text & ImageView
+* Email address: yjk5591@naver.com
 
-* Notification box of point reward at the top right of the screen
+** Lee Sora**
 
-* Pop-up window using fragment when click the notification box
+* Student ID Number: 201635824
 
-* floating action button implementation to movement between activities, adding animation
+* Department: Software
 
-* Pop-up window of settings; implementation of switch button
-
-* Overall design
-
-* Workflow & Prototype implementation
-
-* Database implementation using room libraries
-
-* Bottom menu implementation using BottomNavigationView
-
-* Top menu implementation & swipe screen function using Tab Layout & ViewPager
-
-* adding to do button using FloatingActionButton; when clicked move to creating to do activity
-
-* Overall design
+* Email address: ehrqor39@naver.com
 
 
 Timeline
