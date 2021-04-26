@@ -8,16 +8,18 @@ GCF(GaChon Friday)
 
 ### **Brief Description**
 
+- Think that it will be better to get required info by interactive interface
+
 - FAQ chat program + simple entertainment
 
-- FAQ system for several infos including phone number, schedule, graduation requirements, and etc.
+- FAQ system for several info including phone number, schedule, graduation requirements, and etc.
 
 
 <br/>
 
 ### **Contents**
 
-SCHEDULE
+Schedule
 
 * In dates
 
@@ -29,7 +31,7 @@ SCHEDULE
 
 <br/>
 
-INFORMATION FORM
+Information Form
 
 * Usually formed by individual phone number
 
@@ -37,9 +39,11 @@ INFORMATION FORM
 
 * Only professors with number offered in university homepage will be provided
 
+* Excel DB format
+
 <br/>
 
-ACADEMIC HANDBOOK
+Academic Handbook
 
 * Sorted by year from 2015
 
@@ -47,12 +51,19 @@ ACADEMIC HANDBOOK
 
 * Page number for academic handbook in university handbook of searched department will be provided
 
+* Excel DB format from homepage
+
+<br/>
+
+Random Selector
+
+* Simple entertainment for daily life
 
 <br/>
 
 ### **Key Features**
 
-High detail and efficiency
+High efficiency and simple access
 
   * Compared to existing to-do apps, you can create a to-do list in categorized.
 
