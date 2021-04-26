@@ -150,9 +150,9 @@ Required techniques for implementation
 
 Member Information
 -------------
-**Park Giseong**
+**Park Gisung**
 
-* Student ID number: 2015
+* Student ID number: 201533642
 
 * Department: Software
 
@@ -168,7 +168,7 @@ Member Information
 
 ** Lee Sora**
 
-* Student ID Number: 201635824
+* Student ID Number: 201835489
 
 * Department: Software
 
