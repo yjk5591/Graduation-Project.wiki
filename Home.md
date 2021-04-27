@@ -31,7 +31,7 @@ Schedule
 
 <br/>
 
-Information Form
+Contact List
 
 * Usually formed by individual phone number
 
@@ -55,7 +55,17 @@ Academic Handbook
 
 <br/>
 
-Random Selector
+Graduation Requirements
+
+* Sorted by year from 2015
+
+* Categorized with each departments
+
+* Page number for academic handbook in university handbook of searched department will be provided
+
+<br/> 
+
+Random Roulette
 
 * Simple entertainment for daily life
 
@@ -65,15 +75,11 @@ Random Selector
 
 High efficiency and simple access
 
-  * Compared to existing to-do apps, you can create a to-do list in categorized.
+  * Compared to previous ways to search, you can get answer what you want easier and faster.
 
-Achievement and Fun
+Friendly and Fun
 
-  * You can feel both achievement and fun while collecting a cat with points you earned after completing your job.
-
-Visual Diversity
-
-  * Adding variable images and GUI helps to get higher visual diversity rather than existing to-do APPs.
+  * Unlike other chat programs before, you can use it when you don't have questions.
 
 <br/>
 
@@ -90,70 +96,41 @@ Required techniques for implementation
 
 * Code sharing using github
 
+* Connecting server with HTTP API
+
 <br/>
 
-[ Workflow ]
+[ Server ]
+
+* Opened a HTTP API server to handle cases of the same pattern of questions but with different cases more efficiently.
+
+* HTTP server and kakaotalk openbuilder server give and take the http post request and response.
 
 ![image](https://user-images.githubusercontent.com/64165940/83527083-47c84600-a522-11ea-8c3b-0129aec58ee8.png)
 
-[ Prototype ]
-
-![image](https://user-images.githubusercontent.com/64165940/83527247-80681f80-a522-11ea-9d35-ccf37b9ab1d2.png)
-![image](https://user-images.githubusercontent.com/64165940/83527288-8fe76880-a522-11ea-9a34-e255bd991332.png)
-![image](https://user-images.githubusercontent.com/64165940/83527321-9bd32a80-a522-11ea-903a-714bce9cc6c4.png)
-![image](https://user-images.githubusercontent.com/64165940/83527360-a7beec80-a522-11ea-9da5-45acde0525c5.png)
-![image](https://user-images.githubusercontent.com/64165940/83527390-b1485480-a522-11ea-9742-607268aa6847.png)
-![image](https://user-images.githubusercontent.com/64165940/83527412-ba392600-a522-11ea-9d56-eaca1567005d.png)
-
 [ Database ]
 
-* Database implementation on Android Room Library
+* Database implementation by Excel file
 
-[ _To do_ implementation ]
+[ Schedule Implementation ]
 
-* Top menu & swipe screen function
+* Asking for schedule
 
-* adding to do button
+[ Contact List Implementation ]
 
-* screen of creating to do
+* Asking for contact list
 
-![image](https://user-images.githubusercontent.com/64165940/86178929-3e9fb880-bb64-11ea-81ae-f3542c1f11c8.png)
+[ Academic Handbook Implementation ]
 
-![image](https://user-images.githubusercontent.com/64165940/86178991-64c55880-bb64-11ea-9ac8-e2b75225dfe9.png)
+* Asking for academic handbook
 
-![image](https://user-images.githubusercontent.com/64165940/86179204-cbe30d00-bb64-11ea-8f62-a2c4731141e4.png)
+[ Graduation Requirements Implementation ]
 
-[ _Cat main_ implementation ]
+* Asking for graduation requirements
 
-* Retention point at the top left of the screen
+[ Random Roulette Implementation ]
 
-* Notification box of point reward at the top right of the screen
-
-* Pop-up window using fragment when click the notification box
-
-* floating action button implementation, adding animation
-
-* Pop-up window of settings; implementation of switch button
-
-![image](https://user-images.githubusercontent.com/64165940/86180484-385f0b80-bb67-11ea-8440-b75e43d0fcbd.png)
-
-![image](https://user-images.githubusercontent.com/64165940/86178084-b4a32000-bb62-11ea-8f02-b10474073582.png)
-
-![image](https://user-images.githubusercontent.com/64165940/86179486-50359000-bb65-11ea-87e6-391cebd07182.png)
-
-[ _Cat detail_ implementation ]
-
-* Item list implementation in Shop, Cat book, My Things
-
-* Pop-up window of each item information(toy, food, cat, etc.) when click the items
-
-![image](https://user-images.githubusercontent.com/64165940/86178492-66425100-bb63-11ea-8f2b-fc9283b41453.png)
-
-![image](https://user-images.githubusercontent.com/64165940/86178677-b6b9ae80-bb63-11ea-9f21-4f2d90480dd2.png)
-
-[ Image work ]
-
-* background picture of _cat main_ part
+* Implementing the random roulette function
 
 <br/>
 
