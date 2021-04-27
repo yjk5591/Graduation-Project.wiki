@@ -80,19 +80,15 @@ Visual Diversity
 Required techniques for implementation
 -------------
 
-* Database implementation using Android Room Library
+* Using Kakaotalk Openbuilder as a interactive UI
 
-* Code sharing using Github
+* Machine learning training by using function in Kakaotalk Openbuilder
 
-* Code describing using Android Studio
+* Excel form for database
 
-* Pop-up window implementation using CardView
+* Server connecting by using
 
-* Bottom menu implementation using BottomNavigationView
-
-* Top menu & screen swipe function using ViewPager & Tab Layout
-
-* Item list implementation using RecyclerView
+* Code sharing using github
 
 <br/>
 
