@@ -49,10 +49,7 @@ def search_contact(name, way):
         conn.close()
 
 ```
-
-                       [Database Integration - Contact List]
-
-
+* [Database Integration - Contact List]
 ```
 
 @app.route('/contact', methods=['POST'])
@@ -105,7 +102,7 @@ def contact():
     return jsonify(res)
 
 ```
-                           [API RES/REQ _ Contact List]
+* [API RES/REQ _ Contact List]
 
 <br/>
 
