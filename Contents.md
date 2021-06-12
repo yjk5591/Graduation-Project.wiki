@@ -13,6 +13,4 @@ Database
 
 * FAQ
 
-Kakaotalk Service
-
-* Roulette
+<br/>
