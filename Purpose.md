@@ -1,8 +1,8 @@
 ### **Purpose**
 -------------
 
-- Think that it will be better to get required info by interactive interface
+- To reduce difficulties to searching required information for school life
 
-- FAQ chat program + simple entertainment
+- Too much sequences to access data we need
 
-- FAQ system for several info including phone number, schedule, graduation requirements, and etc.
+- Using dialog interface to access data more easier
