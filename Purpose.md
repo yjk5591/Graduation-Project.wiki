@@ -1,6 +1,8 @@
 ### **Purpose**
 -------------
 
+![image](https://user-images.githubusercontent.com/64190196/121786550-62380380-cbfb-11eb-8c58-44d9c106045c.png)
+
 - To reduce difficulties to searching required information for school life
 
 - Too much sequences to access data we need
