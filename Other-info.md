@@ -1,29 +1,29 @@
-# Overview
-### [Quick start](Quick-start)	 
+Member Information
+-------------
+**Park Gisung**
 
- [Examples](Examples)
+* Student ID number: 201533642
 
- [Features](Features)	
+* Department: Software
 
-# Test Design	
- [Interfaces](Interfaces)
+* Email address: 96sean@naver.com
 
- [XML specification](XML-specification)	
+**Yeo Junku**
 
- [Test_create tool](Test_create-tool)	
+* Student ID Number: 201635824
 
-# Running a test	
- [Local test](Local-test)	
+* Department: Software
 
- [Remote test](Remote-test)	
+* Email address: yjk5591@naver.com
 
- [Pooling tests](Pooling-tests)	
+**Lee Sora**
 
- [Sample rate](Sample-rate)	
+* Student ID Number: 201835489
 
-# Other	
- [Analysis and diagnostics](Analysis-and-diagnostics)	
+* Department: Software
 
- [Troubleshooting](Troubleshooting)
+* Email address: ehrqor39@naver.com
 
-  
+
+Timeline
+--------
