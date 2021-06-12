@@ -1,6 +1,5 @@
-Welcome to the Graduation-Project wiki!
+### **Title**
 -------------
-### Title
 
 GCF(GaChon Friday)
 
