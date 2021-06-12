@@ -18,7 +18,7 @@
 
  [Database](Database)
 
- [Methods](Codes)		
+ [Methods](Methods)		
 
 # Other info
  [Member Information](Member-Information)	
