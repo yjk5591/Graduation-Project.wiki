@@ -17,9 +17,4 @@
 
                                                          [FAQ]
 
-![image](https://user-images.githubusercontent.com/64190196/121787232-e1c7d180-cbff-11eb-9cf1-47d7b62b10e5.png)
-![image](https://user-images.githubusercontent.com/64190196/121787255-03c15400-cc00-11eb-9ab5-4d3df26ccf43.png)
-![image](https://user-images.githubusercontent.com/64190196/121787293-3ff4b480-cc00-11eb-98fb-706693d9d0cc.png)
-![image](https://user-images.githubusercontent.com/64190196/121787295-42efa500-cc00-11eb-82b4-be8ca6411768.png)
-
-                                                    [Recommendation]
+<br/>
