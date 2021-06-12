@@ -10,7 +10,7 @@
 
  [Function Introduction](Function-Introduction)	
 
- [Features](Features)
+ [Key Features](Key-Features)
 
 # Program Description
 
