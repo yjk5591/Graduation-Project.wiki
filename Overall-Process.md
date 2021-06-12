@@ -19,7 +19,7 @@
 
 ![image](https://user-images.githubusercontent.com/64190196/121785450-cc997580-cbf4-11eb-9fbf-a73b74db934c.png)
 
-|:[Machine Learning]:|
+                                                  [Machine Learning]
 
 ![image](https://user-images.githubusercontent.com/64190196/121785508-15512e80-cbf5-11eb-9226-699514f79405.png)
 ![image](https://user-images.githubusercontent.com/64190196/121785517-24d07780-cbf5-11eb-86df-d03a30856721.png)
