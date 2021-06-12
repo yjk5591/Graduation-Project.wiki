@@ -84,6 +84,7 @@ def schedule():
 
     return jsonify(res)
 ```
+* [Schedule DB]
 <br/>
 
 **Contact List**
@@ -173,6 +174,7 @@ def contact():
     return jsonify(res)
 
 ```
+* [Contact DB]
 
 <br/>
 
@@ -184,6 +186,72 @@ def contact():
 
 * Page number for academic handbook in university handbook of searched department will be provided
 
+* [Database Integration _ Graduation Requirements]
+```
+def search_grad(major, stdnum):
+    conn = pymysql.connect(host='localhost', user='root', password='1234', db='gcf', charset='utf8')
+    try:
+        with conn.cursor() as curs:
+            first = None
+            second = None
+            stdnum = stdnum[0:2]
+            sql1 = "SELECT FIRST FROM GRAD WHERE NAME=\""+major + "\" AND STDNUM=\"" + stdnum + "\" "
+            curs.execute(sql1)
+            rs = curs.fetchall()
+
+            for row in rs:
+                for data in row:
+                    print(data, end=" ")
+                    first = data
+                print()
+
+            sql2 = "SELECT SECOND FROM GRAD WHERE NAME=\""+major + "\" AND STDNUM=\"" + stdnum + "\" "
+            curs.execute(sql2)
+            rs = curs.fetchall()
+
+            for row in rs:
+                for data in row:
+                    print(data, end=" ")
+                    second = data
+                print()
+
+            return first, second
+    finally:
+        conn.close()
+```
+
+* [API RES/REQ _ Graduation Requirements]
+```
+@app.route('/gr', methods=['POST'])
+def gradient():
+    req = request.get_json()
+    std_num = req["action"]["detailParams"]["학번"]["value"]
+    major = req["action"]["detailParams"]["Major"]["value"]
+
+    url = grad_url(std_num)
+    first, second = search_grad(major, std_num)
+    if first == None:
+        text = "해당 정보가 존재하지 않습니다."
+    elif first != None and second != None:
+        text = major + " " + std_num + "학번의 졸업요건은 " + url + " 해당 링크의 " + first + ", " + second + " 페이지에 기재되어있습니다."
+    elif first != None and second == None:
+        text = major + " " + std_num + "학번의 졸업요건은 " + url + " 해당 링크의 " + first + " 페이지에 기재되어있습니다."
+    res = {
+        "version": "2.0",
+        "template": {
+            "outputs": [
+                {
+                    "simpleText": {
+                        "text": text
+                    }
+                }
+            ]
+        }
+    }
+
+    return jsonify(res)
+```
+
 <br/>
 
 **FAQ**
@@ -194,4 +262,174 @@ def contact():
 
 * List created by crawling
 
+* Web Crawling _ FAQ
+```
+def search_FAQ(keyword):
+    url = f"https://www.gachon.ac.kr/affairs/info/04.jsp?pageNum=0&pageSize=10&delYn=N&approve=&answer=&secret=&boardType_seq=341&searchopt=title&searchword={keyword}&x=0&y=0"
+
+    page = requests.get(url)
+    soup = BeautifulSoup(page.content, "html.parser")
+
+    total = soup.find(attrs={'class': 'total'}).text.split()[1]
+
+    title_list = []
+    content_list = []
+
+    if (total == 0):
+        print("There's no result from keyword : " + keyword)
+    else:
+        print("Total number of answers are : " + total)
+        titles = soup.find(attrs={'class': "faq_list"}).find_all('a')
+        a = 0
+        for title in titles:
+            asd = title.text.strip()
+            title_list.append(asd)
+
+    if (total == 0):
+        print("There's no result from keyword : " + keyword)
+    else:
+        print("Total number of answers are : " + total)
+        titles2 = soup.find(attrs={'class': "faq_list"}).find_all('dd')
+        a = 0
+        for title2 in titles2:
+            asd = title2.text.strip()
+            content_list.append(asd)
+
+    return title_list, content_list
+```
+* [API RES/REQ _ FAQ]
+```
+@app.route('/faq', methods=['POST'])
+def faq():
+    req = request.get_json()
+    keyword = req["action"]["detailParams"]["Keyword"]["value"]
+
+    title, content = search_FAQ(keyword)
+
+    text = [keyword + "관련 FAQ입니다.\n"]
+
+    for i in range(len(title)):
+        t = "Q. " + title[i] + "\n" + "A. " + content[i] + "\n\n"
+        text.append(t)
+
+    text = "".join(text)
+    print(text)
+
+    res = {
+        "version": "2.0",
+        "template": {
+            "outputs": [
+                {
+                    "simpleText": {
+                        "text": text
+                    }
+                }
+            ]
+        }
+    }
+
+    return jsonify(res)
+```
+* [Graduation Requirements]
+
+
+
+<br/>
+
+**Check Ongoing Lectures**
+
+* [Database Integration _ Check Ongoing Lectures]
+```
+def search_contact(name, way):
+    conn = pymysql.connect(host='localhost', user='root', password='1234', db='gcf', charset='utf8')
+    try:
+        with conn.cursor() as curs:
+            sql = "SELECT " + way + " FROM CONTACT WHERE NAME=\""+name + "\""
+            curs.execute(sql)
+            rs = curs.fetchall()
+
+            for row in rs:
+                for data in row:
+                    print(data, end=" ")
+                    value = data
+                print()
+
+            return value
+    finally:
+        conn.close()
+```
+
+<br/>
+
+**Recommendation**
+
+* [Database Integration _ Recommendation]
+```
+def search_study():
+    conn = pymysql.connect(host='localhost', user='root', password='1234', db='gcf', charset='utf8')
+    weekday, time, minute = get_time()
+    now_time = time*100 + minute
+
+    loc = None
+    lecture = None
+
+    cafe_list = []
+    cafe = None
+
+    if weekday == "토" or weekday == "일":
+        weekday = "주말"
+    else:
+        weekday = "평일"
+
+    try:
+        with conn.cursor() as curs:
+            sql = "SELECT NAME, START, END, DISTANCE FROM CAFE WHERE DAY=\""+ weekday + "\""
+            curs.execute(sql)
+            rs = curs.fetchall()
+
+            for row in rs:
+                if int(row[1]) < now_time and int(row[2]) > now_time:
+                    cafe_list.append([row[0], int(row[3])])
+
+            if len(cafe_list) > 1:
+                cafe_list.sort(key=lambda x: x[1])
+                cafe = cafe_list[0][0]
+
+            return cafe
+
+    finally:
+        conn.close()
+```
+* [API RES/REQ _ Recommendation]
+```
+@app.route('/study', methods=['POST'])
+def study():
+
+    weekday, time, minute = get_time()
+
+    if weekday != "토" and weekday != "일" and time >= 9 and time <= 17:
+        text = "중앙도서관이 현재 운영 중입니다. 도서관에서 공부는 어떠신가요?"
+    else:
+        cafe_name = search_study()
+        if cafe_name != None:
+            text = "현재 운영 중인 가장 가까운 카페 " + cafe_name + "에 방문하시는 건 어떠신가요?"
+        else:
+            text = "너무 한적한 시간이네요. 가벼운 산책은 어떠신가요?"
+
+    res = {
+        "version": "2.0",
+        "template": {
+            "outputs": [
+                {
+                    "simpleText": {
+                        "text": text
+                    }
+                }
+            ]
+        }
+    }
+
+    return jsonify(res)
+```
+* [Cafe DB]
 <br/>
