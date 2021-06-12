@@ -126,7 +126,7 @@ This method is intended to communicate with KakaoTalk's open builder server.
 
 It gets contact way, person's name for parameter.
 
-Call search_schedule and send a response to open builder server.
+Call search_contact and send a response to open builder server.
 
 ```
 
@@ -187,9 +187,9 @@ def contact():
 
 * [Database Access _ Graduation Requirements]
 
-search_contact access database and find number or office of requested person.
+search_grad access database and find graduation requirements.
 
-parameter for SQL query is name and way to contact.
+parameter for SQL query is major and student number.
 
 if there is no data matched, return None.
 
@@ -230,9 +230,9 @@ def search_grad(major, stdnum):
 
 This method is intended to communicate with KakaoTalk's open builder server.
 
-It gets semester, schedule name, year for parameter.
+It gets student number, major for parameter.
 
-Call search_schedule and send a response to open builder server.
+Call search_grad and send a response to open builder server.
 
 ```
 @app.route('/gr', methods=['POST'])
@@ -270,6 +270,11 @@ def gradient():
 **FAQ**
 
 * [Web Crawling _ FAQ]
+
+search_FAQ is for web crawling with keyword.
+
+search matched FAQ list with keyword, and collect top 10 FAQ.
+
 ```
 def search_FAQ(keyword):
     url = f"https://www.gachon.ac.kr/affairs/info/04.jsp?pageNum=0&pageSize=10&delYn=N&approve=&answer=&secret=&boardType_seq=341&searchopt=title&searchword={keyword}&x=0&y=0"
@@ -308,9 +313,9 @@ def search_FAQ(keyword):
 
 This method is intended to communicate with KakaoTalk's open builder server.
 
-It gets semester, schedule name, year for parameter.
+It gets keyword for parameter.
 
-Call search_schedule and send a response to open builder server.
+Call search_FAQ and send a response to open builder server.
 
 ```
 @app.route('/faq', methods=['POST'])
@@ -352,11 +357,9 @@ def faq():
 
 * [Database Access _ Check Ongoing Lectures]
 
-search_contact access database and find number or office of requested person.
+When search_contact is called, it checks current time and find ongoing lecture of professor.
 
-parameter for SQL query is name and way to contact.
-
-if there is no data matched, return None.
+If there is ongoing lecture, add additional information.
 
 ```
 def search_contact(name, way):
@@ -385,11 +388,13 @@ def search_contact(name, way):
 
 * [Database Access _ Recommendation]
 
-search_contact access database and find number or office of requested person.
+This is method for recommend.
 
-parameter for SQL query is name and way to contact.
+When search_study is called, it checks current time.
 
-if there is no data matched, return None.
+If library is open now, recommend library.
+
+If not, recommend the nearest cafe currently open.
 
 ```
 def search_study():
@@ -428,6 +433,8 @@ def search_study():
         conn.close()
 ```
 * [API RES/REQ _ Recommendation]
+
+
 ```
 @app.route('/study', methods=['POST'])
 def study():
