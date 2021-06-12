@@ -1,12 +1,12 @@
 Welcome to the Graduation-Project wiki!
 -------------
-### **Title**
+### Title
 
 GCF(GaChon Friday)
 
 <br/>
 
-### **Brief Description**
+### Brief Description
 
 - Think that it will be better to get required info by interactive interface
 
