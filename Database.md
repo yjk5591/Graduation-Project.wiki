@@ -48,6 +48,7 @@ Database implementation by Excel file
 * Page number for academic handbook in university handbook of searched department will be provided
 
 * [Graduation Requirements DB]
+<br/>
 ![image](https://user-images.githubusercontent.com/64190196/121788529-e2b13100-cc08-11eb-93ed-caeb2c955c06.png)
 ![image](https://user-images.githubusercontent.com/64190196/121788533-e5138b00-cc08-11eb-8f32-06db85d16231.png)
 
