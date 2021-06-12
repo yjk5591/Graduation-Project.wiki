@@ -1,4 +1,4 @@
-### **Overall Process**
+### **Process**
 -------------
 
 **Implementation**
