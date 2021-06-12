@@ -15,6 +15,75 @@ Database implementation by Excel file
 
 * Excel DB Format
 
+* [Database Integration _ Academic Schedule]
+```
+def search_schedule(sem, name):
+    conn = pymysql.connect(host='localhost', user='root', password='1234', db='gcf', charset='utf8')
+    try:
+        with conn.cursor() as curs:
+            start = None
+            end = None
+            sem = sem[0:1]
+            sql1 = "SELECT START FROM SCHEDULE WHERE NAME=\""+name + "\" AND SEMESTER=\"" + sem + "\" "
+            curs.execute(sql1)
+            rs = curs.fetchall()
+
+            for row in rs:
+                for data in row:
+                    print(data, end=" ")
+                    start = data
+                print()
+
+            sql2 = "SELECT END FROM SCHEDULE WHERE NAME=\"" + name + "\" AND SEMESTER=\"" + sem + "\" "
+            curs.execute(sql2)
+            rs = curs.fetchall()
+
+            for row in rs:
+                for data in row:
+                    print(data, end=" ")
+                    end = data
+                print()
+
+            return start, end
+    finally:
+        conn.close()
+```
+
+* [API RES/REQ _ Academic Schedule]
+```
+@app.route('/schedule', methods=['POST'])
+def schedule():
+    req = request.get_json()
+
+    semester = req["action"]["detailParams"]["학기"]["value"]
+    schedule_name = req["action"]["detailParams"]["학사일정"]["value"]
+    year = req["action"]["detailParams"]["년도"]["value"]
+
+    print("받은 파라미터: ", semester, schedule_name, year)
+
+    start, end = search_schedule(semester, schedule_name)
+    if start == None:
+        text = "해당 정보가 존재하지 않습니다."
+    elif start != None and end != None:
+        text = year + "년 " + semester + " " + schedule_name + " 일정은 " + str(start)[0:10] + "부터 " + str(end)[0:10] + " 까지입니다"
+    elif start != None and end == None:
+        text = year + "년 " + semester + " " + schedule_name + " 일정은 " + str(start)[0:10] + " 입니다"
+
+    res = {
+        "version": "2.0",
+        "template": {
+            "outputs": [
+                {
+                    "simpleText": {
+                        "text": text
+                    }
+                }
+            ]
+        }
+    }
+
+    return jsonify(res)
+```
 <br/>
 
 **Contact List**
@@ -29,7 +98,7 @@ Database implementation by Excel file
 
 * Excel DB Format
 
-* [Database Integration - Contact List]
+* [Database Integration _ Contact List]
 
 ```
 def search_contact(name, way):
