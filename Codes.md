@@ -1,9 +1,9 @@
-### **Codes**
+### **Methods**
 -------------
 
 **Academic Schedule**
 
-* [Database Integration _ Academic Schedule]
+* [Database Access _ Academic Schedule]
 ```
 def search_schedule(sem, name):
     conn = pymysql.connect(host='localhost', user='root', password='1234', db='gcf', charset='utf8')
@@ -78,7 +78,7 @@ def schedule():
 
 **Contact List**
 
-* [Database Integration _ Contact List]
+* [Database Access _ Contact List]
 
 ```
 def search_contact(name, way):
@@ -158,7 +158,7 @@ def contact():
 
 **Graduation Requirements**
 
-* [Database Integration _ Graduation Requirements]
+* [Database Access _ Graduation Requirements]
 ```
 def search_grad(major, stdnum):
     conn = pymysql.connect(host='localhost', user='root', password='1234', db='gcf', charset='utf8')
@@ -302,7 +302,7 @@ def faq():
 
 **Check Ongoing Lectures**
 
-* [Database Integration _ Check Ongoing Lectures]
+* [Database Access _ Check Ongoing Lectures]
 ```
 def search_contact(name, way):
     conn = pymysql.connect(host='localhost', user='root', password='1234', db='gcf', charset='utf8')
