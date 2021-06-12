@@ -17,7 +17,7 @@
 
  [Kakaotalk Service](Kakaotalk-Service)
 
-[Overall Process](Overall-Process)
+ [Process](Process)
 
  [Codes](Codes)	
 
@@ -35,4 +35,4 @@
 
  [PPT](PPT)
 
-  
+ [Video](Video)
