@@ -18,10 +18,6 @@
 
  [Database](Database)
 
- [Kakaotalk Service](Kakaotalk-Service)
-
- [Process](Process)
-
  [Codes](Codes)		
 
 # Other info
