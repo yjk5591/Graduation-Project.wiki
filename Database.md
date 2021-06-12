@@ -29,6 +29,8 @@ Database implementation by Excel file
 
 * Excel DB Format
 
+* [Database Integration - Contact List]
+
 ```
 def search_contact(name, way):
     conn = pymysql.connect(host='localhost', user='root', password='1234', db='gcf', charset='utf8')
@@ -49,7 +51,7 @@ def search_contact(name, way):
         conn.close()
 
 ```
-* [Database Integration - Contact List]
+* [API RES/REQ _ Contact List]
 ```
 
 @app.route('/contact', methods=['POST'])
@@ -102,7 +104,6 @@ def contact():
     return jsonify(res)
 
 ```
-* [API RES/REQ _ Contact List]
 
 <br/>
 
