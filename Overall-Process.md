@@ -1,16 +1,16 @@
 ### **Overall Process**
 -------------
 
-We are using Kakaotalk Openbuiler as a chat platform. These are the reasons why we use this as our chat platform.
+**Implementation**
 
-<br/><br/>
+1. Get Input Question
 
-**Kakaotalk Openbuilder**
+2. Classify Question
 
-* High Accessibility
+3. Analyze Question
 
-* Providing Chat UI
+4. Access Server & DB
 
-* Various Functions
+5. Return Output
 
 <br/>
