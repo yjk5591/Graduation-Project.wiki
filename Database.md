@@ -13,46 +13,40 @@ Database implementation by Excel file
 
 * From 2017
 
-* Excel Format
-
-* Table Tag
+* Excel DB Format
 
 <br/>
 
-**Contact**
+**Contact List**
 
 * Every subjects
 
-* Newly updated version in 2021
+* Usually formed by individual phone number
 
-* Excel Format
+*Sorted by name
 
-* Table Tag
+* Only professors with number offered in university homepage will be provided
+
+* Excel DB Format
 
 <br/>
 
 **Graduation Requirements**
 
-* In dates
+* Sorted by year from 2015
 
-* Yearly
+* Categorized with each departments
 
-* From 2017
-
-* Excel Format
-
-* Table Tag
+* Page number for academic handbook in university handbook of searched department will be provided
 
 <br/>
 
 **FAQ**
 
-* In dates
+* Keywords are existed
 
-* Yearly
+* Show around 10 lists by entering keywords
 
-* From 2017
-
-* Excel Format
+* List created by crawling
 
 <br/>
