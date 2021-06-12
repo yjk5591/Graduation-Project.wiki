@@ -5,14 +5,14 @@
 
  [Features](Features)	
 
-# Test Design	
+# Functions explanation
  [Interfaces](Interfaces)
 
  [XML specification](XML-specification)	
 
  [Test_create tool](Test_create-tool)	
 
-# Running a test	
+# For developers
  [Local test](Local-test)	
 
  [Remote test](Remote-test)	
@@ -21,7 +21,7 @@
 
  [Sample rate](Sample-rate)	
 
-# Other	
+# Other info
  [Analysis and diagnostics](Analysis-and-diagnostics)	
 
  [Troubleshooting](Troubleshooting)
