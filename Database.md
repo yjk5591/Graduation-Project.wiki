@@ -54,16 +54,7 @@ Database implementation by Excel file
 ![image](https://user-images.githubusercontent.com/64190196/121788529-e2b13100-cc08-11eb-93ed-caeb2c955c06.png)
 ![image](https://user-images.githubusercontent.com/64190196/121788533-e5138b00-cc08-11eb-8f32-06db85d16231.png)
 
-<br/>
 
-
-**FAQ**
-
-* Keywords are existed
-
-* Show around 10 lists by entering keywords
-
-* List created by crawling
 
 <br/>
 
