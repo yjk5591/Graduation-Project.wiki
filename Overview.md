@@ -29,7 +29,7 @@ GCF(GaChon Friday)
 
 <br/>
 
-### **Installation environment**
+### **Installation Environment**
 -------------
 
 - Kakaotalk API Openbuilder
