@@ -10,6 +10,11 @@
  [Contents](Contents)
 
 # Functions explanation
+
+ [Server](Server)
+
+ [Database](Database)
+
  [Components](Components)
 
  [Codes](Codes)	
