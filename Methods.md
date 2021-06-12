@@ -1,7 +1,7 @@
 ### **Methods**
 -------------
 
-**Academic Schedule**
+# Academic Schedule
 
 * [Database Access _ Academic Schedule]
 
@@ -90,7 +90,7 @@ def schedule():
 <br/>
 
 
-**Contact List**
+# Contact
 
 * [Database Access _ Contact List]
 
@@ -183,7 +183,7 @@ def contact():
 <br/>
 
 
-**Graduation Requirements**
+# Graduation Requirements
 
 * [Database Access _ Graduation Requirements]
 
@@ -267,7 +267,7 @@ def gradient():
 
 <br/>
 
-**FAQ**
+# FAQ
 
 * [Web Crawling _ FAQ]
 
@@ -352,8 +352,7 @@ def faq():
 
 <br/>
 
-
-**Check Ongoing Lectures**
+# Check Ongoing Lectures
 
 * [Database Access _ Check Ongoing Lectures]
 
@@ -383,8 +382,7 @@ def search_contact(name, way):
 
 <br/>
 
-
-**Recommendation**
+# Recommendation 
 
 * [Database Access _ Recommendation]
 
