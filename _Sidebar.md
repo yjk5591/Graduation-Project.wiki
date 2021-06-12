@@ -1,4 +1,4 @@
-# Overview
+# Project Overview
 ### [Title](Title)	 
 
  [Purpose](Purpose)
@@ -7,7 +7,16 @@
 
  [Contents](Contents)
 
-# Functions explanation
+# Program Introduction
+ [Local test](Local-test)	
+
+ [Remote test](Remote-test)	
+
+ [Pooling tests](Pooling-tests)	
+
+ [Sample rate](Sample-rate)
+
+# Program explanation
 
  [Server](Server)
 
@@ -17,16 +26,7 @@
 
  [Process](Process)
 
- [Codes](Codes)	
-
-# For developers
- [Local test](Local-test)	
-
- [Remote test](Remote-test)	
-
- [Pooling tests](Pooling-tests)	
-
- [Sample rate](Sample-rate)	
+ [Codes](Codes)		
 
 # Other info
  [Member Information](Member-Information)	
