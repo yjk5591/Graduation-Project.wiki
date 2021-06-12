@@ -14,7 +14,7 @@
 
  [Sample rate](Sample-rate)
 
-# Program explanation
+# Program Description
 
  [Server](Server)
 
