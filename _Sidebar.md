@@ -3,8 +3,6 @@
 
  [Purpose](Purpose)
 
- [Brief Description](Brief-Description)
-
  [Installation Environment](Installation-Environment)
 
  [Contents](Contents)
