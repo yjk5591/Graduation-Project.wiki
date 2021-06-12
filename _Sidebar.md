@@ -6,13 +6,11 @@
  [Installation Environment](Installation-Environment)
 
 # Program Introduction
- [Local test](Local-test)	
+ [To Access](To-Access)	
 
- [Remote test](Remote-test)	
+ [Function Introduction](Function-Introduction)	
 
- [Pooling tests](Pooling-tests)	
-
- [Sample rate](Sample-rate)
+ [Features](Features)
 
 # Program Description
 
