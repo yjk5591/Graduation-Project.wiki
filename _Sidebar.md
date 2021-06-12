@@ -9,8 +9,6 @@
 
  [Contents](Contents)
 
- [Functions](Functions)
-
 # Functions explanation
  [Interfaces](Interfaces)
 
