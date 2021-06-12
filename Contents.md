@@ -1,12 +1,16 @@
 ### **Contents**
 -------------
 
-Schedule
+Server
 
-* In dates
+Database
 
-* Yearly
+* Schedule
 
-* From 2017
+* Contact List
 
-* Excel Format
+* Graduation Requirements
+
+* FAQ
+
+Roulette
