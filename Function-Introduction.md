@@ -6,7 +6,7 @@
 ![image](https://user-images.githubusercontent.com/64190196/121787064-f6f03080-cbfe-11eb-8c51-8606a4bd5862.png)
 ![image](https://user-images.githubusercontent.com/64190196/121787067-fa83b780-cbfe-11eb-831c-693b89751e59.png)
 
-                                     [Contact & Location of Gachon University employee]
+                                   [Contact & Location of Gachon University employee]
 
 ![image](https://user-images.githubusercontent.com/64190196/121787105-2f900a00-cbff-11eb-9716-48d23af7a020.png)
 
