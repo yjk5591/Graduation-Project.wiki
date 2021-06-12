@@ -1,4 +1,3 @@
-Welcome to the Graduation-Project wiki!
 
 ### **Title**
 -------------
