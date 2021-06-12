@@ -10,11 +10,9 @@
  [Contents](Contents)
 
 # Functions explanation
- [Interfaces](Interfaces)
+ [Components](Components)
 
- [XML specification](XML-specification)	
-
- [Test_create tool](Test_create-tool)	
+ [Codes](Codes)	
 
 # For developers
  [Local test](Local-test)	
