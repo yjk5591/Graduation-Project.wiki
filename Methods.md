@@ -4,6 +4,13 @@
 **Academic Schedule**
 
 * [Database Access _ Academic Schedule]
+
+search_schedule access database and find requested annual schedule.
+
+parameter for SQL query is semester and schedule name.
+
+if there is no data matched, return None.
+
 ```
 def search_schedule(sem, name):
     conn = pymysql.connect(host='localhost', user='root', password='1234', db='gcf', charset='utf8')
@@ -38,6 +45,13 @@ def search_schedule(sem, name):
 ```
 
 * [API RES/REQ _ Academic Schedule]
+
+This method is intended to communicate with KakaoTalk's open builder server.
+
+It gets semester, schedule name, year for parameter.
+
+Call search_schedule and send a response to open builder server.
+
 ```
 @app.route('/schedule', methods=['POST'])
 def schedule():
@@ -80,6 +94,12 @@ def schedule():
 
 * [Database Access _ Contact List]
 
+search_contact access database and find number or office of requested person.
+
+parameter for SQL query is name and way to contact.
+
+if there is no data matched, return None.
+
 ```
 def search_contact(name, way):
     conn = pymysql.connect(host='localhost', user='root', password='1234', db='gcf', charset='utf8')
@@ -101,6 +121,13 @@ def search_contact(name, way):
 
 ```
 * [API RES/REQ _ Contact List]
+
+This method is intended to communicate with KakaoTalk's open builder server.
+
+It gets contact way, person's name for parameter.
+
+Call search_schedule and send a response to open builder server.
+
 ```
 
 @app.route('/contact', methods=['POST'])
@@ -159,6 +186,13 @@ def contact():
 **Graduation Requirements**
 
 * [Database Access _ Graduation Requirements]
+
+search_contact access database and find number or office of requested person.
+
+parameter for SQL query is name and way to contact.
+
+if there is no data matched, return None.
+
 ```
 def search_grad(major, stdnum):
     conn = pymysql.connect(host='localhost', user='root', password='1234', db='gcf', charset='utf8')
@@ -193,6 +227,13 @@ def search_grad(major, stdnum):
 ```
 
 * [API RES/REQ _ Graduation Requirements]
+
+This method is intended to communicate with KakaoTalk's open builder server.
+
+It gets semester, schedule name, year for parameter.
+
+Call search_schedule and send a response to open builder server.
+
 ```
 @app.route('/gr', methods=['POST'])
 def gradient():
@@ -264,6 +305,13 @@ def search_FAQ(keyword):
     return title_list, content_list
 ```
 * [API RES/REQ _ FAQ]
+
+This method is intended to communicate with KakaoTalk's open builder server.
+
+It gets semester, schedule name, year for parameter.
+
+Call search_schedule and send a response to open builder server.
+
 ```
 @app.route('/faq', methods=['POST'])
 def faq():
@@ -303,6 +351,13 @@ def faq():
 **Check Ongoing Lectures**
 
 * [Database Access _ Check Ongoing Lectures]
+
+search_contact access database and find number or office of requested person.
+
+parameter for SQL query is name and way to contact.
+
+if there is no data matched, return None.
+
 ```
 def search_contact(name, way):
     conn = pymysql.connect(host='localhost', user='root', password='1234', db='gcf', charset='utf8')
@@ -328,7 +383,14 @@ def search_contact(name, way):
 
 **Recommendation**
 
-* [Database Integration _ Recommendation]
+* [Database Access _ Recommendation]
+
+search_contact access database and find number or office of requested person.
+
+parameter for SQL query is name and way to contact.
+
+if there is no data matched, return None.
+
 ```
 def search_study():
     conn = pymysql.connect(host='localhost', user='root', password='1234', db='gcf', charset='utf8')
