@@ -7,8 +7,10 @@ We are using Kakaotalk Openbuiler as a chat platform. These are the reasons why 
 
 **Kakaotalk Openbuilder**
 
-* Providing chat UI
+* High Accessibility
 
-* Various functions
+* Providing Chat UI
+
+* Various Functions
 
 <br/>
