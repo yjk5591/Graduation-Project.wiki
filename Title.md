@@ -7,4 +7,4 @@ GT(Gachon Tars)
 
 <br/>
 
-![image](https://www.google.com/url?sa=i&url=https%3A%2F%2Fjackbandy.medium.com%2Fjust-like-tars-from-interstellar-googles-ad-preferences-page-is-not-100-honest-with-you-18b0f6ef952c&psig=AOvVaw1BY_Y6zYuYuHfQ16GeCfRw&ust=1623599242950000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCLjfvt-4kvECFQAAAAAdAAAAABAE)
+![image](https://user-images.githubusercontent.com/64190196/121782238-87b91300-cbe3-11eb-8557-2b33ae5ed3bf.png)
