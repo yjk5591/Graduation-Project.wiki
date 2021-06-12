@@ -23,7 +23,7 @@ Database implementation by Excel file
 
 * Usually formed by individual phone number
 
-*Sorted by name
+* Sorted by name
 
 * Only professors with number offered in university homepage will be provided
 
