@@ -5,8 +5,6 @@
 
  [Installation Environment](Installation-Environment)
 
- [Contents](Contents)
-
 # Program Introduction
  [Local test](Local-test)	
 
