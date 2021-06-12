@@ -22,8 +22,8 @@
  [Sample rate](Sample-rate)	
 
 # Other info
- [Analysis and diagnostics](Analysis-and-diagnostics)	
+ [Member Information](Member-Information)	
 
- [Troubleshooting](Troubleshooting)
+ [PPT](PPT)
 
   
